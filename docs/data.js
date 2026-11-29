@@ -175,7 +175,7 @@ window.REGISTER_DATA = {
     },
     {
       "slug": "05-assurance-blowback",
-      "title": "05. Assurance Agent: Blowback",
+      "title": "05. Assurance: Blowback",
       "question": "What do these tests of membership, authorship and control require of established parties and of this inquiry?",
       "links": [
         "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/ARTICLE-INDEX.md#05-assurance-blowback"
@@ -621,10 +621,47 @@ window.REGISTER_DATA = {
     },
     {
       "anchor": "05-assurance-blowback",
-      "heading": "05. Discussion: Blowback",
+      "heading": "05. Assurance: Blowback",
       "passages": [
         {
           "paragraph": "P069",
+          "topic": "Assurance: affiliation without joining",
+          "items": [
+            "A10-S01"
+          ]
+        },
+        {
+          "paragraph": "P070",
+          "topic": "Assurance: technical deployments and character identity",
+          "items": [
+            "A08",
+            "A28"
+          ]
+        },
+        {
+          "paragraph": "P071",
+          "topic": "Assurance: internal democracy and control",
+          "items": [
+            "A07-D01",
+            "A09-D14",
+            "A15-D02"
+          ]
+        },
+        {
+          "paragraph": "P073",
+          "topic": "Public contestation procedure",
+          "items": [
+            "Complete dossier register"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "05-discussion-blowback",
+      "heading": "Discussion",
+      "passages": [
+        {
+          "paragraph": "P075",
           "topic": "Competing democratic criteria and their effects",
           "items": [
             "A07",
@@ -636,56 +673,25 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P070",
+          "paragraph": "P076",
           "topic": "Comparative models of preference-based representation",
           "items": [
             "A07-D01"
           ]
         },
         {
-          "paragraph": "P071",
+          "paragraph": "P077",
           "topic": "AI Olof Palme's credit limit and payment per prompt",
           "items": [
             "INT-2026-10-15-MALMO#P064"
           ]
         },
         {
-          "paragraph": "P072",
+          "paragraph": "P078",
           "topic": "Answerability and the Jyllands-Posten caption",
           "items": [
             "A09-S01",
             "INT-2026-10-15-MALMO"
-          ]
-        },
-        {
-          "paragraph": "P073",
-          "topic": "Assurance: affiliation without joining",
-          "items": [
-            "A10-S01"
-          ]
-        },
-        {
-          "paragraph": "P074",
-          "topic": "Assurance: technical deployments and character identity",
-          "items": [
-            "A08",
-            "A28"
-          ]
-        },
-        {
-          "paragraph": "P075",
-          "topic": "Assurance: internal democracy and control",
-          "items": [
-            "A07-D01",
-            "A09-D14",
-            "A15-D02"
-          ]
-        },
-        {
-          "paragraph": "P077",
-          "topic": "Public contestation procedure",
-          "items": [
-            "Complete dossier register"
           ]
         }
       ]
@@ -695,14 +701,14 @@ window.REGISTER_DATA = {
       "heading": "Conclusion",
       "passages": [
         {
-          "paragraph": "P079",
+          "paragraph": "P080",
           "topic": "Synthesis of the empirical findings",
           "items": [
             "Complete dossier register"
           ]
         },
         {
-          "paragraph": "P080",
+          "paragraph": "P081",
           "topic": "Limitations and future research",
           "items": [
             "Complete dossier register",

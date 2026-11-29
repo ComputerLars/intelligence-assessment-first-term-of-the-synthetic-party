@@ -4,7 +4,7 @@
 
 The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 126 source links to 90 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
 
-`P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells, footnotes and typographical section breaks (* * *). Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
+`P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells and footnotes. Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
 
 [Case file](../README.md) · [Dossier register](DOSSIERS.md) · [Supplement register](supplements/README.md)
 
@@ -95,20 +95,27 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 | P065 · AI Olof Palme, the Aarhus Congress and jurisdiction | [A27-D48](dossiers/A27.md#a27-d48) · [A27-D43](dossiers/A27.md#a27-d43) |
 
 <a id="05-assurance-blowback"></a>
-<a id="05-discussion-blowback"></a>
 
-## 05. Discussion: Blowback
+## 05. Assurance: Blowback
 
 | Passage | Sources |
 |---|---|
-| P069 · Competing democratic criteria and their effects | [A07](dossiers/A07.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) · [A28](dossiers/A28.md) · [A30](dossiers/A30.md) · [A08](dossiers/A08.md) |
-| P070 · Comparative models of preference-based representation | [A07-D01](dossiers/A07.md#a07-d01) |
-| P071 · AI Olof Palme's credit limit and payment per prompt | [Recorded conversation · P064](supplements/malmo/TRANSCRIPT.md#P064) |
-| P072 · Answerability and the Jyllands-Posten caption | [A09-S01](dossiers/A09.md#a09-s01) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P073 · Assurance: affiliation without joining | [A10-S01](dossiers/A10.md#a10-s01) |
-| P074 · Assurance: technical deployments and character identity | [A08](dossiers/A08.md) · [A28](dossiers/A28.md) |
-| P075 · Assurance: internal democracy and control | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
-| P077 · Public contestation procedure | [Complete dossier register](DOSSIERS.md) |
+| P069 · Assurance: affiliation without joining | [A10-S01](dossiers/A10.md#a10-s01) |
+| P070 · Assurance: technical deployments and character identity | [A08](dossiers/A08.md) · [A28](dossiers/A28.md) |
+| P071 · Assurance: internal democracy and control | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
+| P073 · Public contestation procedure | [Complete dossier register](DOSSIERS.md) |
+
+<a id="05-discussion-blowback"></a>
+<a id="discussion"></a>
+
+## Discussion
+
+| Passage | Sources |
+|---|---|
+| P075 · Competing democratic criteria and their effects | [A07](dossiers/A07.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) · [A28](dossiers/A28.md) · [A30](dossiers/A30.md) · [A08](dossiers/A08.md) |
+| P076 · Comparative models of preference-based representation | [A07-D01](dossiers/A07.md#a07-d01) |
+| P077 · AI Olof Palme's credit limit and payment per prompt | [Recorded conversation · P064](supplements/malmo/TRANSCRIPT.md#P064) |
+| P078 · Answerability and the Jyllands-Posten caption | [A09-S01](dossiers/A09.md#a09-s01) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
 
 <a id="06-conclusion"></a>
 
@@ -116,5 +123,5 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P079 · Synthesis of the empirical findings | [Complete dossier register](DOSSIERS.md) |
-| P080 · Limitations and future research | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P080 · Synthesis of the empirical findings | [Complete dossier register](DOSSIERS.md) |
+| P081 · Limitations and future research | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
