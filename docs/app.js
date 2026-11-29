@@ -78,7 +78,7 @@ function renderAgent(n){
 }
 function renderArticle() {
  pageTitle.textContent='Publication note';
- content.innerHTML=`<section class="hero"><div class="eyebrow">EUROPEAN DEMOCRACY SWORD</div><h2>${esc(data.title)}</h2><p>${esc(data.author)}</p></section><p>${esc(data.publicationNote)}</p><p class="entry-actions"><a class="enter" href="#register">Source dossiers</a> · <a href="#concordance">Assessment concordance</a></p><p class="note">Computer Lars / Asker Bryld Staunæs · Artistic research. The investigating bureau is fictional; the historical sources are authentic.</p>`;
+ content.innerHTML=`<section class="hero"><div class="eyebrow">EUROPEAN DEMOCRACY SWORD</div><h2>${esc(data.title)}</h2><p>${esc(data.author)}</p></section><p>${esc(data.publicationNote)}</p><p class="entry-actions"><a class="enter" href="#register">Source dossiers</a> · <a href="#concordance">Assessment concordance</a></p><p class="note">Computer Lars / Asker Bryld Staunæs · Artistic research.</p>`;
 }
 function concordanceLink(s) {
  if(/^A\d{2}-[SD]\d+$/.test(s))return `<a href="#record/${s}">${s}</a>`;

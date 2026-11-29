@@ -4,7 +4,7 @@
 
 The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 126 source links to 90 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
 
-`P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells and footnotes. Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
+`P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells, footnotes and typographical section breaks (* * *). Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
 
 [Case file](../README.md) · [Dossier register](DOSSIERS.md) · [Supplement register](supplements/README.md)
 
