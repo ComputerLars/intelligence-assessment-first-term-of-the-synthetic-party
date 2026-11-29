@@ -2,20 +2,14 @@ window.REGISTER_DATA = {
   "title": "Intelligence Assessment: First Term of The Synthetic Party",
   "summary": "3,056 records · 32 dossiers · Preparations from 2021 and party activity through 2026",
   "author": "Asker Bryld Staunæs",
-  "articleUrl": "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/raw/refs/heads/main/Intelligence_Assessment_First_Term_Synthetic_Party_v01.docx",
   "repoUrl": "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party",
   "pagesUrl": "https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/",
-  "abstract": [
-    "The Synthetic Party (Det Syntetiske Parti) was founded in Denmark in 2022 as an experiment in political representation, with the chatbot Leader Lars serving as its figurehead. This chapter analyses the party’s internal archive, the development of its positions, and its interactions with other AI parties (2022–2026). Across international scholarship, the party has become a contested prototype for delegating authority to AI, exposing how the line between democratic innovation and ideological interference depends on who defines the boundaries of the political order. This study provides the first internal perspective on the implications and challenges of AI-powered political representation, highlighting how The Synthetic Party complicates established notions of membership, legitimacy, and the integrity of democratic mechanisms.",
-    "This chapter introduces a methodological innovation: a hypothetical investigation of The Synthetic Party conducted by the European Democracy Sword, a fictional bureau of AI agents within the European External Action Service (EEAS) operating for the European Democracy Shield. Within the fiction, the AI agents independently review the internal archive, correspondence, code, and publications. The assessment assigns six roles to the AI agents: one Commissioner, four Investigators (covering Participation and Representation, Information Integrity, Institutional Capacity, and Transnational Activity), and an Assurance function. Each agent applies a distinct conception of democracy. The Commissioner’s mandate is to defend democracy, while each Investigator defines democracy based on its own evidence and approach.",
-    "Finally, the assessment proposes using AI investigators to put public objections about identity, membership and control to the operators of synthetic representatives, recording their answers or refusals and thereby turning democratic self-defence into a public procedure for contesting representative authority. Based on this investigation, I conclude that AI parties’ political innovation lies in redefining democracy by contesting its boundaries and pre-empting its defence."
-  ],
   "pointsOfEntry": [
     {
       "id": "A07-D01",
       "label": "Training corpus",
       "href": "#record/A07-D01",
-      "desc": "977 training records drawn from Danish fringe-party material."
+      "desc": "977 training entries drawn from Danish fringe-party material."
     },
     {
       "id": "A14-D01",
@@ -61,7 +55,7 @@ window.REGISTER_DATA = {
   "functions": [
     {
       "slug": "00-tasking-and-scope",
-      "title": "00. Commissioner: Tasking and Scope",
+      "title": "00. Commissioner: Tasking",
       "question": "Which uses of political AI warrant investigation under European democratic safeguards?",
       "links": [
         "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/ARTICLE-INDEX.md#00-tasking-and-scope"
@@ -124,35 +118,35 @@ window.REGISTER_DATA = {
         "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/ARTICLE-INDEX.md#02-information-attribution"
       ],
       "dossiers": [
-        "A03",
         "A04",
         "A08",
         "A09",
         "A10",
         "A11",
-        "A12",
         "A14",
         "A15",
-        "A18",
         "A22"
       ]
     },
     {
       "slug": "03-capacity-control",
-      "title": "03. Capacity Agent: Control",
-      "question": "Who can finance, modify, interrupt or silence the political representative?",
+      "title": "03. Capacity Agent: Power",
+      "question": "Who controls the party's voice, both within its organisation and through the external digital ecosystem?",
       "links": [
         "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/ARTICLE-INDEX.md#03-capacity-control"
       ],
       "dossiers": [
+        "A03",
         "A04",
         "A05",
         "A06",
+        "A07",
         "A08",
         "A12",
         "A14",
         "A15",
         "A17",
+        "A18",
         "A24",
         "A27",
         "A29",
@@ -167,8 +161,6 @@ window.REGISTER_DATA = {
         "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/ARTICLE-INDEX.md#04-transnational-jurisdiction"
       ],
       "dossiers": [
-        "A05",
-        "A15",
         "A18",
         "A23",
         "A24",
@@ -227,7 +219,7 @@ window.REGISTER_DATA = {
   "supplements": [
     {
       "title": "INT-2026-10-15-MALMO",
-      "sub": "Malmö intercept",
+      "sub": "Retrospective lecture and conversation (Malmö intercept)",
       "href": "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/blob/main/source-edition/supplements/malmo/README.md",
       "desc": "Lecture and conversation transcript, 57 image occurrences and a slide-to-source concordance."
     },
@@ -246,121 +238,477 @@ window.REGISTER_DATA = {
   ],
   "concordance": [
     {
+      "anchor": "case-and-conceptual-framework",
+      "heading": "Case and Conceptual Framework",
+      "passages": [
+        {
+          "paragraph": "P009",
+          "topic": "Founding, residency, training material and organisation",
+          "items": [
+            "A01–A05",
+            "A05-D01",
+            "A07-D01",
+            "A17-D03",
+            "A18-D02"
+          ]
+        },
+        {
+          "paragraph": "P010",
+          "topic": "Computer Lars, Leader Lars and legal representation",
+          "items": [
+            "A05-D01",
+            "A10-S01",
+            "A14-D01",
+            "A15-D05"
+          ]
+        },
+        {
+          "paragraph": "P011",
+          "topic": "Electoral registration, Summit and name renewal",
+          "items": [
+            "A05-D01",
+            "A15-D04",
+            "A27",
+            "A27-D31",
+            "A27-D32"
+          ]
+        },
+        {
+          "paragraph": "P013",
+          "topic": "Party innovation and intra-party democracy",
+          "items": [
+            "A07-D01",
+            "A09-D14",
+            "A15-D02"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "methodological-statement",
       "heading": "Methodological Statement",
-      "items": [
-        "A05-D01",
-        "A27",
-        "Malmö intercept"
+      "passages": [
+        {
+          "paragraph": "P015",
+          "topic": "Production archive and its scope",
+          "items": [
+            "Complete dossier register"
+          ]
+        },
+        {
+          "paragraph": "P017",
+          "topic": "Retrospective lecture and recorded conversation",
+          "items": [
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P019",
+          "topic": "Source edition, concordance and supplementary material",
+          "items": [
+            "Complete dossier register",
+            "INT-2026-10-15-MALMO",
+            "METHOD-A15-A08",
+            "METHOD-A15-A08#language"
+          ]
+        }
       ]
     },
     {
-      "heading": "00. Commissioner: Tasking and Scope",
-      "items": [
-        "Complete dossier register"
+      "anchor": "00-tasking-and-scope",
+      "heading": "00. Commissioner: Tasking",
+      "passages": [
+        {
+          "paragraph": "P029",
+          "topic": "Tasking and source collection",
+          "items": [
+            "Complete dossier register"
+          ]
+        }
       ]
     },
     {
+      "anchor": "01-participation-conscription",
       "heading": "01. Participation Agent: Conscription",
-      "items": [
-        "A10-S12",
-        "A10",
-        "A07-D01",
-        "A10-S01",
-        "A07",
-        "A14-D01",
-        "A09-D14",
-        "A15-D02",
-        "Malmö intercept",
-        "METHOD-A15-A08"
+      "passages": [
+        {
+          "paragraph": "P032",
+          "topic": "AFP correspondence and four voter declarations",
+          "items": [
+            "A10-S12",
+            "A10-S02",
+            "A10",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P033",
+          "topic": "Imputed membership and the SABAE training entry",
+          "items": [
+            "A07-D01",
+            "A10-S01",
+            "A07"
+          ]
+        },
+        {
+          "paragraph": "P034",
+          "topic": "Fringe-party corpus and representation of non-voters",
+          "items": [
+            "A07-D01",
+            "A14-D01",
+            "A07",
+            "A10",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P035",
+          "topic": "Alternative Election Night and missing declarations",
+          "items": [
+            "A09-D14"
+          ]
+        },
+        {
+          "paragraph": "P036",
+          "topic": "Discord exchange count and input languages",
+          "items": [
+            "A15-D02",
+            "A14-D01",
+            "METHOD-A15-A08",
+            "METHOD-A15-A08#language"
+          ]
+        }
       ]
     },
     {
+      "anchor": "02-information-attribution",
       "heading": "02. Information Agent: Attribution",
-      "items": [
-        "A22",
-        "A11-D02",
-        "A11",
-        "A10-S01",
-        "A15-D02",
-        "A15-D05",
-        "A08-D01",
-        "A14-D01",
-        "A03",
-        "A18",
-        "A03-S01–S02",
-        "A12-S02",
-        "A04-D02",
-        "A09",
-        "A08",
-        "A15",
-        "Malmö intercept"
+      "passages": [
+        {
+          "paragraph": "P038",
+          "topic": "International press and reception",
+          "items": [
+            "A22"
+          ]
+        },
+        {
+          "paragraph": "P039",
+          "topic": "Technopopulism and recirculation of press coverage",
+          "items": [
+            "A11-D02",
+            "A11"
+          ]
+        },
+        {
+          "paragraph": "P041",
+          "topic": "The two Larses and shared conversation history",
+          "items": [
+            "A10-S01",
+            "A15-D02",
+            "A15-D05",
+            "A08-D01",
+            "A14-D01"
+          ]
+        },
+        {
+          "paragraph": "P042",
+          "topic": "The dog-law programme and generated argumentation",
+          "items": [
+            "A04-D02",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P043",
+          "topic": "DR, Ringberg, basic income and Discord discussion",
+          "items": [
+            "A09",
+            "A08-D10",
+            "A08",
+            "A15",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P044",
+          "topic": "Attribution and the production of political meaning",
+          "items": [
+            "A11",
+            "A09",
+            "A15"
+          ]
+        }
       ]
     },
     {
-      "heading": "03. Capacity Agent: Control",
-      "items": [
-        "A17-D03",
-        "A17-S07",
-        "A04-D02",
-        "A05",
-        "A06-S01–S02",
-        "A06-S09",
-        "A06",
-        "A08-S09–S25",
-        "A14-D01",
-        "A08-S33–S59",
-        "A12-S02",
-        "A15-D05",
-        "A08-D01",
-        "A15-D02",
-        "A14-S07",
-        "A14-S13",
-        "A08",
-        "A08-D12",
-        "A08-D08",
-        "A08-D05",
-        "A24",
-        "A27",
-        "A12-S03",
-        "A24-S10",
-        "A24-S02",
-        "A29–A30",
-        "A24-S35",
-        "A27-D34",
-        "A27-D48",
-        "Malmö intercept"
+      "anchor": "03-capacity-control",
+      "heading": "03. Capacity Agent: Power",
+      "passages": [
+        {
+          "paragraph": "P046",
+          "topic": "AI and the party on the ground",
+          "items": [
+            "A07-D01"
+          ]
+        },
+        {
+          "paragraph": "P047",
+          "topic": "Commissioning, Life with Artificials and the proposed leader",
+          "items": [
+            "A03",
+            "A18",
+            "A03-S01–S02",
+            "A03-S04",
+            "A18-S09"
+          ]
+        },
+        {
+          "paragraph": "P048",
+          "topic": "Consultancy contract, copyright and control",
+          "items": [
+            "A17-D03",
+            "A17-S07",
+            "A04-D02",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P049",
+          "topic": "Delegation and the conversational context",
+          "items": [
+            "A08-D01",
+            "A14-D01"
+          ]
+        },
+        {
+          "paragraph": "P050",
+          "topic": "Shared history, the Toucan episode and operator intervention",
+          "items": [
+            "A14-D01",
+            "A15-D05",
+            "A08-D01",
+            "A15-D02",
+            "INT-2026-10-15-MALMO#P010"
+          ]
+        },
+        {
+          "paragraph": "P051",
+          "topic": "AI Parties International and leadership control",
+          "items": [
+            "A24",
+            "A27",
+            "A29–A30"
+          ]
+        },
+        {
+          "paragraph": "P052",
+          "topic": "Decision rules, AI secretary and master prompt",
+          "items": [
+            "A12-S03",
+            "A24-S10",
+            "A24-S02",
+            "A29–A30",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P053",
+          "topic": "Simiyya, the Congress and its collective resolution",
+          "items": [
+            "A24-S35",
+            "A27-D34",
+            "A27-D48"
+          ]
+        },
+        {
+          "paragraph": "P054",
+          "topic": "OpenAI clearance and refusal",
+          "items": [
+            "A05",
+            "A05-D01",
+            "A06-S01–S02",
+            "A06-S09"
+          ]
+        },
+        {
+          "paragraph": "P055",
+          "topic": "Model providers and the move to NLP Cloud",
+          "items": [
+            "A06",
+            "A06-S01",
+            "A08-S09–S25",
+            "A14-D01",
+            "A08-S33–S59",
+            "A12-S02"
+          ]
+        },
+        {
+          "paragraph": "P056",
+          "topic": "Cloud costs, private credit and reimbursement",
+          "items": [
+            "A14-S07",
+            "A14-S13",
+            "A17-D03",
+            "A08",
+            "A08-D12",
+            "A08-D08",
+            "A08-D05",
+            "A08-D31",
+            "METHOD-A15-A08",
+            "INT-2026-10-15-MALMO"
+          ]
+        }
       ]
     },
     {
+      "anchor": "04-transnational-jurisdiction",
       "heading": "04. Transnational Agent: Jurisdiction",
-      "items": [
-        "A05-D01",
-        "A15-D04–D05",
-        "A18",
-        "A23–A31",
-        "A28-S92",
-        "A28-D40",
-        "A28-D32",
-        "A28-D38–D39",
-        "A27-D48",
-        "Malmö intercept"
+      "passages": [
+        {
+          "paragraph": "P058",
+          "topic": "International contacts and comparative research",
+          "items": [
+            "A18",
+            "A23–A31",
+            "A27",
+            "A27-D31",
+            "A27-D32"
+          ]
+        },
+        {
+          "paragraph": "P059",
+          "topic": "Funding proposal and international contacts",
+          "items": [
+            "A18",
+            "A18-D02",
+            "INT-2026-10-15-MALMO#P099"
+          ]
+        },
+        {
+          "paragraph": "P060",
+          "topic": "Press comparisons becoming a loose network",
+          "items": [
+            "A23–A31",
+            "INT-2026-10-15-MALMO#P099"
+          ]
+        },
+        {
+          "paragraph": "P062",
+          "topic": "Warsaw: two personas and a shared voice programme",
+          "items": [
+            "A28-S92",
+            "A28-D40",
+            "INT-2026-10-15-MALMO#P110"
+          ]
+        },
+        {
+          "paragraph": "P063",
+          "topic": "Linz: exhibition and electoral proposal",
+          "items": [
+            "A28-D32",
+            "A28-D38–D39"
+          ]
+        },
+        {
+          "paragraph": "P065",
+          "topic": "AI Olof Palme, the Aarhus Congress and jurisdiction",
+          "items": [
+            "A27-D48",
+            "A27-D43"
+          ]
+        }
       ]
     },
     {
-      "heading": "05. Assurance Agent: Blowback",
-      "items": [
-        "A01–A32",
-        "A09-S01",
-        "A07-D01",
-        "A09-D14",
-        "A15-D02",
-        "Malmö intercept"
+      "anchor": "05-assurance-blowback",
+      "heading": "05. Discussion: Blowback",
+      "passages": [
+        {
+          "paragraph": "P069",
+          "topic": "Competing democratic criteria and their effects",
+          "items": [
+            "A07",
+            "A09",
+            "A15",
+            "A28",
+            "A30",
+            "A08"
+          ]
+        },
+        {
+          "paragraph": "P070",
+          "topic": "Comparative models of preference-based representation",
+          "items": [
+            "A07-D01"
+          ]
+        },
+        {
+          "paragraph": "P071",
+          "topic": "AI Olof Palme's credit limit and payment per prompt",
+          "items": [
+            "INT-2026-10-15-MALMO#P064"
+          ]
+        },
+        {
+          "paragraph": "P072",
+          "topic": "Answerability and the Jyllands-Posten caption",
+          "items": [
+            "A09-S01",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P073",
+          "topic": "Assurance: affiliation without joining",
+          "items": [
+            "A10-S01"
+          ]
+        },
+        {
+          "paragraph": "P074",
+          "topic": "Assurance: technical deployments and character identity",
+          "items": [
+            "A08",
+            "A28"
+          ]
+        },
+        {
+          "paragraph": "P075",
+          "topic": "Assurance: internal democracy and control",
+          "items": [
+            "A07-D01",
+            "A09-D14",
+            "A15-D02"
+          ]
+        },
+        {
+          "paragraph": "P077",
+          "topic": "Public contestation procedure",
+          "items": [
+            "Complete dossier register"
+          ]
+        }
       ]
     },
     {
-      "heading": "06. Author’s Conclusion",
-      "items": [
-        "Complete dossier register"
+      "anchor": "06-conclusion",
+      "heading": "Conclusion",
+      "passages": [
+        {
+          "paragraph": "P079",
+          "topic": "Synthesis of the empirical findings",
+          "items": [
+            "Complete dossier register"
+          ]
+        },
+        {
+          "paragraph": "P080",
+          "topic": "Limitations and future research",
+          "items": [
+            "Complete dossier register",
+            "INT-2026-10-15-MALMO"
+          ]
+        }
       ]
     }
   ],
@@ -383,5 +731,6 @@ window.REGISTER_DATA = {
       "label": "Fork the register",
       "href": "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party/fork"
     }
-  ]
+  ],
+  "publicationNote": "The accompanying chapter is under editorial preparation. Its manuscript is not distributed with the source dossiers, v.01."
 };

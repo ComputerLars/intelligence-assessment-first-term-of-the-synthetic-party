@@ -1,0 +1,43 @@
+name: Withdraw manuscript from v.01 release (one time)
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/withdraw-manuscript-v01-once.yml
+permissions:
+  contents: write
+jobs:
+  withdraw:
+    if: github.event.before == 'd799106c999d16044fe4901fd288cd5bfbe9df45'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove only the chapter attachment and align the existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          release=$(gh api "repos/$GITHUB_REPOSITORY/releases/429264708")
+          test "$(jq -r '.tag_name' <<<"$release")" = 'v.01'
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v.01" --jq '.object.sha')
+          test "$current" = '0b75817867c2bee464d668989bc1c3bde1494993' || test "$current" = "$GITHUB_SHA"
+          asset=$(jq -r '.assets[] | select(.id==692731487) | .name' <<<"$release")
+          if [[ -n "$asset" ]]; then
+            test "$asset" = 'Intelligence_Assessment_First_Term_Synthetic_Party_v01.docx'
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/releases/assets/692731487"
+          fi
+          if [[ "$current" != "$GITHUB_SHA" ]]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/v.01" -f sha="$GITHUB_SHA" -F force=true >/dev/null
+          fi
+          cat > /tmp/release-note <<'EOF'
+          Intelligence Assessment: First Term of The Synthetic Party · source dossiers, v.01
+          
+          Public source registry: https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/
+          
+          3,056 records in 32 dossiers; 126 record-level source links to 90 distinct records. Four records remain indexed without reproduced content. The revised assessment concordance and source register remain available. The accompanying chapter manuscript is not distributed with the source edition.
+          
+          Computer Lars / Asker Bryld Staunæs.
+          EOF
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/429264708" -F body=@/tmp/release-note >/dev/null
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/429264708" --jq '[.assets[] | select(.name=="Intelligence_Assessment_First_Term_Synthetic_Party_v01.docx")] | length')" = 0
+          echo 'v.01 source release retained; manuscript attachment removed.'

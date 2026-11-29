@@ -5,3 +5,7 @@
 Source dossiers for *Intelligence Assessment: First Term of The Synthetic Party*: 3,056 registered records in 32 dossiers, with the Malmö intercept and the exchange, language and cost audit.
 
 Record identifiers are stable. The [edition note](source-edition/EDITION.md) describes the material reproduced, withheld and represented only in part.
+
+### Concordance and publication update · 29 November 2026
+
+The assessment concordance and registry navigation follow the revised chapter in preparation (126 record-level source links to 90 distinct records). The chapter manuscript is not distributed with the source edition. The 3,056 source records, 32 dossiers, stable identifiers and historical source-file inventory remain unchanged. The source edition remains v.01.

@@ -16,7 +16,7 @@ The Synthetic Party was founded in Denmark in 2022 with the chatbot Leader Lars 
 
 Open a dossier or enter a record identifier.
 
-[Assigned functions](https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/#functions) · [Malmö intercept and quantitative methods](source-edition/supplements/README.md)
+[Assigned functions](https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/#functions) · [Retrospective lecture, conversation and quantitative methods](source-edition/supplements/README.md)
 
 [Training corpus](source-edition/dossiers/A07.md#a07-d01) · [Chatbot code](source-edition/dossiers/A14.md#a14-d01) · [Consultancy agreement](source-edition/dossiers/A17.md#a17-d03) · [Congress resolution](source-edition/dossiers/A27.md#a27-d34)
 
@@ -40,8 +40,10 @@ The operator of this register retains authority over issue closure, accepted rev
 
 This register accompanies Asker Bryld Staunæs, *Intelligence Assessment: First Term of The Synthetic Party*, prepared as a chapter for the proposed edited volume *Political Parties and Digital Innovations: Participation, Democracy and Efficiency* (working title), edited by Fabio G. Lupato, Oscar Barberà, Valeria Tarditi and Marco Meloni for Palgrave Macmillan.
 
+The chapter manuscript is not distributed with the source dossiers, v.01. The assessment concordance links the revised chapter in preparation to the archived evidence.
+
 An artistic research project by **Computer Lars / Asker Bryld Staunæs**.
 
 The European Democracy Sword is a fictional investigating bureau. Its agents assemble, examine and screen these dossiers as an EU intelligence file. The records derive from The Synthetic Party's historical production archive. Their reproduction status, redactions and source limitations are documented in this edition.
 
-[Article](https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/#article) · [Concordance](source-edition/ARTICLE-INDEX.md) · [Repository](https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party) · [Citation](CITING.md)
+[Publication note](https://computerlars.github.io/intelligence-assessment-first-term-of-the-synthetic-party/#article) · [Concordance](source-edition/ARTICLE-INDEX.md) · [Repository](https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party) · [Citation](CITING.md)

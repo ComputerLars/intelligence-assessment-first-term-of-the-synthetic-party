@@ -32,3 +32,12 @@ assert.equal(vm.runInContext("languageHref(true,'#file/source-edition/supplement
 assert.equal(vm.runInContext("languageHref(false,'#record/A17-D03?lang=en')",ctx),'#record/A17-D03?lang=original');
 for(const [path,f] of Object.entries(files))if(f.en_view){assert(fs.existsSync(stage+'/'+f.en_view),path);assert.equal(f.kind,'text');}
 console.log('Verified language routes preserve passage locators and original access.');
+assert(!Object.keys(files).some(p=>!p.includes('/')&&p.endsWith('.docx')));
+assert(!vm.runInContext('data.articleUrl || data.abstract',ctx));
+assert(vm.runInContext('data.publicationNote.includes("not distributed")',ctx));
+assert(vm.runInContext('data.functions[3].title.includes("Power") && data.functions[3].dossiers.includes("A03") && data.functions[3].dossiers.includes("A18") && !data.functions[2].dossiers.includes("A03")',ctx));
+assert(vm.runInContext('concordanceLink("INT-2026-10-15-MALMO#P064").includes("TRANSCRIPT.md?at=P064")',ctx));
+const concordance=JSON.parse(fs.readFileSync(stage+'/'+files['source-edition/ARTICLE-INDEX.md'].view)).html;
+for(const anchor of ['03-capacity-control','03-capacity-power','05-assurance-blowback','05-discussion-blowback','case-and-conceptual-framework'])assert(concordance.includes('id="'+anchor+'"'));
+vm.runInContext('renderArticle()',ctx);assert(!vm.runInContext('content.innerHTML',ctx).includes('.docx'));
+console.log('Verified thematic concordance, stable anchors, supplement routes and no manuscript download.');

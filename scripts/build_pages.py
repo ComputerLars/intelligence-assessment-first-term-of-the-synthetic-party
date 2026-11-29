@@ -27,7 +27,7 @@ for name in tracked:
  if not src.is_file():continue
  if name.startswith('docs/'):
   dest=OUT/name[5:];dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dest)
- if not (name.startswith('source-edition/') or ('/' not in name and src.suffix.lower() in {'.md','.txt','.cff','.docx'})):continue
+ if not (name.startswith('source-edition/') or ('/' not in name and src.suffix.lower() in {'.md','.txt','.cff'})):continue
  # Executable historical HTML is never served as HTML.
  dest=OUT/'archive'/name
  if src.suffix.lower() in {'.html','.htm','.svg'}:dest=Path(str(dest)+'.txt')
