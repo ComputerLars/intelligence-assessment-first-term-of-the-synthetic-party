@@ -30,6 +30,10 @@ Give the record identifier or registry address and quote the disputed statement.
 
 The operator of this register retains authority over issue closure, accepted revisions and publication.
 
+### Privacy and rights enquiries
+
+This register is maintained for artistic and scholarly purposes. Requests concerning personal data, confidentiality, copyright, correction or removal of material may be submitted privately to Asker Bryld Staunæs at [abs@cc.au.dk](mailto:abs@cc.au.dk), identifying the relevant record where possible. Requests will be assessed under applicable law, and material may be corrected, redacted, removed or have its access restricted where appropriate. Please do not include personal or confidential information in public GitHub issues.
+
 ## Reading the file
 
 `S` identifies correspondence; `D` identifies a document, data or media record. **[████]** marks redaction; **[…]** marks an omitted passage. Four records remain indexed without reproduced content: `A23-D10–D12` and `A29-D19`.

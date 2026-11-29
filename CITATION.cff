@@ -6,5 +6,7 @@ version: "v.01"
 authors:
   - family-names: "Staunæs"
     given-names: "Asker Bryld"
+    affiliation: "Aarhus University"
+    orcid: "https://orcid.org/0009-0003-1523-1987"
 url: "https://github.com/ComputerLars/intelligence-assessment-first-term-of-the-synthetic-party"
 abstract: "Historical correspondence, code, documents and media concerning The Synthetic Party, organised as the dossiers of the fictional European Democracy Sword investigation."
