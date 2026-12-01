@@ -254,16 +254,6 @@ window.REGISTER_DATA = {
         },
         {
           "paragraph": "P010",
-          "topic": "Computer Lars, Leader Lars and legal representation",
-          "items": [
-            "A05-D01",
-            "A10-S01",
-            "A14-D01",
-            "A15-D05"
-          ]
-        },
-        {
-          "paragraph": "P011",
           "topic": "Electoral registration, Summit and name renewal",
           "items": [
             "A05-D01",
@@ -271,6 +261,16 @@ window.REGISTER_DATA = {
             "A27",
             "A27-D31",
             "A27-D32"
+          ]
+        },
+        {
+          "paragraph": "P011",
+          "topic": "Computer Lars, Leader Lars and legal representation",
+          "items": [
+            "A05-D01",
+            "A10-S01",
+            "A14-D01",
+            "A15-D05"
           ]
         },
         {
@@ -296,14 +296,14 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P019",
+          "paragraph": "P017",
           "topic": "Retrospective lecture and recorded conversation",
           "items": [
             "INT-2026-10-15-MALMO"
           ]
         },
         {
-          "paragraph": "P021",
+          "paragraph": "P018",
           "topic": "Source edition, concordance and supplementary material",
           "items": [
             "Complete dossier register",
@@ -319,7 +319,7 @@ window.REGISTER_DATA = {
       "heading": "00. Commissioner: Tasking",
       "passages": [
         {
-          "paragraph": "P030",
+          "paragraph": "P031",
           "topic": "Tasking and source collection",
           "items": [
             "Complete dossier register"
@@ -332,7 +332,7 @@ window.REGISTER_DATA = {
       "heading": "01. Participation Agent: Conscription",
       "passages": [
         {
-          "paragraph": "P032",
+          "paragraph": "P033",
           "topic": "AFP correspondence and four voter declarations",
           "items": [
             "A10-S12",
@@ -342,14 +342,14 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P033",
+          "paragraph": "P034",
           "topic": "Imputed membership and the absence of a joining process",
           "items": [
             "A10-S01"
           ]
         },
         {
-          "paragraph": "P034",
+          "paragraph": "P035",
           "topic": "The SABAE training entry and inherited membership",
           "items": [
             "A07-D01",
@@ -358,7 +358,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P035",
+          "paragraph": "P036",
           "topic": "Fringe-party corpus and representation of non-voters",
           "items": [
             "A07-D01",
@@ -369,7 +369,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P036",
+          "paragraph": "P037",
           "topic": "Discord exchange count and input languages",
           "items": [
             "A15-D02",
@@ -385,14 +385,14 @@ window.REGISTER_DATA = {
       "heading": "02. Information Agent: Attribution",
       "passages": [
         {
-          "paragraph": "P038",
+          "paragraph": "P039",
           "topic": "International press and reception",
           "items": [
             "A22"
           ]
         },
         {
-          "paragraph": "P039",
+          "paragraph": "P040",
           "topic": "Technopopulism and recirculation of press coverage",
           "items": [
             "A11-D02",
@@ -400,7 +400,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P040",
+          "paragraph": "P041",
           "topic": "The two Larses and shared conversation history",
           "items": [
             "A10-S01",
@@ -411,7 +411,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P041",
+          "paragraph": "P042",
           "topic": "The dog-law programme and generated argumentation",
           "items": [
             "A04-D02",
@@ -419,7 +419,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P042",
+          "paragraph": "P043",
           "topic": "DR, Ringberg, basic income and Discord discussion",
           "items": [
             "A09",
@@ -430,7 +430,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P043",
+          "paragraph": "P044",
           "topic": "Attribution and the production of political meaning",
           "items": [
             "A11",
@@ -445,14 +445,14 @@ window.REGISTER_DATA = {
       "heading": "03. Capacity Agent: Power",
       "passages": [
         {
-          "paragraph": "P045",
+          "paragraph": "P046",
           "topic": "AI and the party on the ground",
           "items": [
             "A07-D01"
           ]
         },
         {
-          "paragraph": "P046",
+          "paragraph": "P047",
           "topic": "Commissioning, Life with Artificials and the proposed leader",
           "items": [
             "A03",
@@ -463,7 +463,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P047",
+          "paragraph": "P048",
           "topic": "Consultancy contract, copyright and control",
           "items": [
             "A17-D03",
@@ -473,7 +473,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P048",
+          "paragraph": "P049",
           "topic": "Delegation and the conversational context",
           "items": [
             "A08-D01",
@@ -481,7 +481,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P049",
+          "paragraph": "P050",
           "topic": "Shared history, the Toucan episode and operator intervention",
           "items": [
             "A14-D01",
@@ -492,29 +492,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P050",
-          "topic": "AI Parties International, leadership control, decision rules, AI secretary and master prompt",
-          "items": [
-            "A24",
-            "A27",
-            "A29–A30",
-            "A12-S03",
-            "A24-S10",
-            "A24-S02",
-            "INT-2026-10-15-MALMO"
-          ]
-        },
-        {
           "paragraph": "P051",
-          "topic": "Simiyya, the Congress and its collective resolution",
-          "items": [
-            "A24-S35",
-            "A27-D34",
-            "A27-D48"
-          ]
-        },
-        {
-          "paragraph": "P052",
           "topic": "OpenAI clearance and refusal",
           "items": [
             "A05",
@@ -524,7 +502,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P053",
+          "paragraph": "P052",
           "topic": "Model providers and the move to NLP Cloud",
           "items": [
             "A06",
@@ -536,7 +514,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P054",
+          "paragraph": "P053",
           "topic": "Cloud costs, private credit and reimbursement",
           "items": [
             "A14-S07",
@@ -550,6 +528,28 @@ window.REGISTER_DATA = {
             "METHOD-A15-A08",
             "INT-2026-10-15-MALMO"
           ]
+        },
+        {
+          "paragraph": "P054",
+          "topic": "AI Parties International, leadership control, decision rules, AI secretary and master prompt",
+          "items": [
+            "A24",
+            "A27",
+            "A29–A30",
+            "A12-S03",
+            "A24-S10",
+            "A24-S02",
+            "INT-2026-10-15-MALMO"
+          ]
+        },
+        {
+          "paragraph": "P055",
+          "topic": "Simiyya, the Congress and its collective resolution",
+          "items": [
+            "A24-S35",
+            "A27-D34",
+            "A27-D48"
+          ]
         }
       ]
     },
@@ -558,7 +558,7 @@ window.REGISTER_DATA = {
       "heading": "04. Transnational Agent: Jurisdiction",
       "passages": [
         {
-          "paragraph": "P056",
+          "paragraph": "P057",
           "topic": "International contacts and comparative research",
           "items": [
             "A18",
@@ -569,7 +569,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P057",
+          "paragraph": "P058",
           "topic": "Funding proposal and international contacts",
           "items": [
             "A18",
@@ -578,7 +578,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P058",
+          "paragraph": "P059",
           "topic": "Press comparisons becoming a loose network",
           "items": [
             "A23–A31",
@@ -586,7 +586,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P060",
+          "paragraph": "P061",
           "topic": "Warsaw: two personas and a shared voice programme",
           "items": [
             "A28-S92",
@@ -595,7 +595,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P061",
+          "paragraph": "P062",
           "topic": "Linz: exhibition and electoral proposal",
           "items": [
             "A28-D32",
@@ -603,7 +603,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P063",
+          "paragraph": "P064",
           "topic": "AI Olof Palme, the Aarhus Congress and jurisdiction",
           "items": [
             "A27-D48",
@@ -617,14 +617,14 @@ window.REGISTER_DATA = {
       "heading": "05. Assurance: Blowback",
       "passages": [
         {
-          "paragraph": "P067",
+          "paragraph": "P068",
           "topic": "Assurance: affiliation without joining",
           "items": [
             "A10-S01"
           ]
         },
         {
-          "paragraph": "P068",
+          "paragraph": "P069",
           "topic": "Assurance: technical deployments and character identity",
           "items": [
             "A08",
@@ -632,7 +632,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P069",
+          "paragraph": "P070",
           "topic": "Assurance: internal democracy and control",
           "items": [
             "A07-D01",
@@ -641,7 +641,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P071",
+          "paragraph": "P072",
           "topic": "Public contestation procedure",
           "items": [
             "Complete dossier register"
@@ -654,7 +654,7 @@ window.REGISTER_DATA = {
       "heading": "Author’s Discussion",
       "passages": [
         {
-          "paragraph": "P073",
+          "paragraph": "P074",
           "topic": "Competing democratic criteria and their effects",
           "items": [
             "A07",
@@ -666,25 +666,10 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P074",
+          "paragraph": "P075",
           "topic": "Comparative models of preference-based representation",
           "items": [
             "A07-D01"
-          ]
-        },
-        {
-          "paragraph": "P075",
-          "topic": "AI Olof Palme's credit limit and payment per prompt",
-          "items": [
-            "INT-2026-10-15-MALMO#P064"
-          ]
-        },
-        {
-          "paragraph": "P076",
-          "topic": "Answerability and the Jyllands-Posten caption",
-          "items": [
-            "A09-S01",
-            "INT-2026-10-15-MALMO"
           ]
         }
       ]
