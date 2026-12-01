@@ -17,17 +17,17 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 | P009 · Founding, residency, training material and organisation | [A01](dossiers/A01.md)–[A05](dossiers/A05.md) · [A05-D01](dossiers/A05.md#a05-d01) · [A07-D01](dossiers/A07.md#a07-d01) · [A17-D03](dossiers/A17.md#a17-d03) · [A18-D02](dossiers/A18.md#a18-d02) |
 | P010 · Computer Lars, Leader Lars and legal representation | [A05-D01](dossiers/A05.md#a05-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) |
 | P011 · Electoral registration, Summit and name renewal | [A05-D01](dossiers/A05.md#a05-d01) · [A15-D04](dossiers/A15.md#a15-d04) · [A27](dossiers/A27.md) · [A27-D31](dossiers/A27.md#a27-d31) · [A27-D32](dossiers/A27.md#a27-d32) |
-| P013 · Party innovation and intra-party democracy | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
+| P015 · Party innovation and intra-party democracy | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
 
 <a id="methodological-statement"></a>
 
-## Methodological Statement
+## Research Design: Institutional Fictions and Archive Assembly
 
 | Passage | Sources |
 |---|---|
-| P015 · Production archive and its scope | [Complete dossier register](DOSSIERS.md) |
-| P017 · Retrospective lecture and recorded conversation | [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P019 · Source edition, concordance and supplementary material | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
+| P017 · Production archive and its scope | [Complete dossier register](DOSSIERS.md) |
+| P019 · Retrospective lecture and recorded conversation | [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P021 · Source edition, concordance and supplementary material | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
 
 <a id="00-tasking-and-scope"></a>
 
@@ -35,7 +35,7 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P028 · Tasking and source collection | [Complete dossier register](DOSSIERS.md) |
+| P030 · Tasking and source collection | [Complete dossier register](DOSSIERS.md) |
 
 <a id="01-participation-conscription"></a>
 
@@ -43,11 +43,11 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P030 · AFP correspondence and four voter declarations | [A10-S12](dossiers/A10.md#a10-s12) · [A10-S02](dossiers/A10.md#a10-s02) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P031 · Imputed membership and the SABAE training entry | [A07-D01](dossiers/A07.md#a07-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A07](dossiers/A07.md) |
-| P032 · Fringe-party corpus and representation of non-voters | [A07-D01](dossiers/A07.md#a07-d01) · [A14-D01](dossiers/A14.md#a14-d01) · [A07](dossiers/A07.md) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P033 · Alternative Election Night and missing declarations | [A09-D14](dossiers/A09.md#a09-d14) |
-| P034 · Discord exchange count and input languages | [A15-D02](dossiers/A15.md#a15-d02) · [A14-D01](dossiers/A14.md#a14-d01) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
+| P032 · AFP correspondence and four voter declarations | [A10-S12](dossiers/A10.md#a10-s12) · [A10-S02](dossiers/A10.md#a10-s02) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P033 · Imputed membership and the absence of a joining process | [A10-S01](dossiers/A10.md#a10-s01) |
+| P034 · The SABAE training entry and inherited membership | [A07-D01](dossiers/A07.md#a07-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A07](dossiers/A07.md) |
+| P035 · Fringe-party corpus and representation of non-voters | [A07-D01](dossiers/A07.md#a07-d01) · [A14-D01](dossiers/A14.md#a14-d01) · [A07](dossiers/A07.md) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P036 · Discord exchange count and input languages | [A15-D02](dossiers/A15.md#a15-d02) · [A14-D01](dossiers/A14.md#a14-d01) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
 
 <a id="02-information-attribution"></a>
 
@@ -55,12 +55,12 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P036 · International press and reception | [A22](dossiers/A22.md) |
-| P037 · Technopopulism and recirculation of press coverage | [A11-D02](dossiers/A11.md#a11-d02) · [A11](dossiers/A11.md) |
-| P039 · The two Larses and shared conversation history | [A10-S01](dossiers/A10.md#a10-s01) · [A15-D02](dossiers/A15.md#a15-d02) · [A15-D05](dossiers/A15.md#a15-d05) · [A08-D01](dossiers/A08.md#a08-d01) · [A14-D01](dossiers/A14.md#a14-d01) |
-| P040 · The dog-law programme and generated argumentation | [A04-D02](dossiers/A04.md#a04-d02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P041 · DR, Ringberg, basic income and Discord discussion | [A09](dossiers/A09.md) · [A08-D10](dossiers/A08.md#a08-d10) · [A08](dossiers/A08.md) · [A15](dossiers/A15.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P042 · Attribution and the production of political meaning | [A11](dossiers/A11.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) |
+| P038 · International press and reception | [A22](dossiers/A22.md) |
+| P039 · Technopopulism and recirculation of press coverage | [A11-D02](dossiers/A11.md#a11-d02) · [A11](dossiers/A11.md) |
+| P040 · The two Larses and shared conversation history | [A10-S01](dossiers/A10.md#a10-s01) · [A15-D02](dossiers/A15.md#a15-d02) · [A15-D05](dossiers/A15.md#a15-d05) · [A08-D01](dossiers/A08.md#a08-d01) · [A14-D01](dossiers/A14.md#a14-d01) |
+| P041 · The dog-law programme and generated argumentation | [A04-D02](dossiers/A04.md#a04-d02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P042 · DR, Ringberg, basic income and Discord discussion | [A09](dossiers/A09.md) · [A08-D10](dossiers/A08.md#a08-d10) · [A08](dossiers/A08.md) · [A15](dossiers/A15.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P043 · Attribution and the production of political meaning | [A11](dossiers/A11.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) |
 
 <a id="03-capacity-control"></a>
 <a id="03-capacity-power"></a>
@@ -69,13 +69,12 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P044 · AI and the party on the ground | [A07-D01](dossiers/A07.md#a07-d01) |
-| P045 · Commissioning, Life with Artificials and the proposed leader | [A03](dossiers/A03.md) · [A18](dossiers/A18.md) · [A03-S01](dossiers/A03.md#a03-s01)–[A03-S02](dossiers/A03.md#a03-s02) · [A03-S04](dossiers/A03.md#a03-s04) · [A18-S09](dossiers/A18.md#a18-s09) |
-| P046 · Consultancy contract, copyright and control | [A17-D03](dossiers/A17.md#a17-d03) · [A17-S07](dossiers/A17.md#a17-s07) · [A04-D02](dossiers/A04.md#a04-d02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P047 · Delegation and the conversational context | [A08-D01](dossiers/A08.md#a08-d01) · [A14-D01](dossiers/A14.md#a14-d01) |
-| P048 · Shared history, the Toucan episode and operator intervention | [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) · [A08-D01](dossiers/A08.md#a08-d01) · [A15-D02](dossiers/A15.md#a15-d02) · [Recorded conversation · P010](supplements/malmo/TRANSCRIPT.md#P010) |
-| P049 · AI Parties International and leadership control | [A24](dossiers/A24.md) · [A27](dossiers/A27.md) · [A29](dossiers/A29.md)–[A30](dossiers/A30.md) |
-| P050 · Decision rules, AI secretary and master prompt | [A12-S03](dossiers/A12.md#a12-s03) · [A24-S10](dossiers/A24.md#a24-s10) · [A24-S02](dossiers/A24.md#a24-s02) · [A29](dossiers/A29.md)–[A30](dossiers/A30.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P045 · AI and the party on the ground | [A07-D01](dossiers/A07.md#a07-d01) |
+| P046 · Commissioning, Life with Artificials and the proposed leader | [A03](dossiers/A03.md) · [A18](dossiers/A18.md) · [A03-S01](dossiers/A03.md#a03-s01)–[A03-S02](dossiers/A03.md#a03-s02) · [A03-S04](dossiers/A03.md#a03-s04) · [A18-S09](dossiers/A18.md#a18-s09) |
+| P047 · Consultancy contract, copyright and control | [A17-D03](dossiers/A17.md#a17-d03) · [A17-S07](dossiers/A17.md#a17-s07) · [A04-D02](dossiers/A04.md#a04-d02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P048 · Delegation and the conversational context | [A08-D01](dossiers/A08.md#a08-d01) · [A14-D01](dossiers/A14.md#a14-d01) |
+| P049 · Shared history, the Toucan episode and operator intervention | [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) · [A08-D01](dossiers/A08.md#a08-d01) · [A15-D02](dossiers/A15.md#a15-d02) · [Recorded conversation · P010](supplements/malmo/TRANSCRIPT.md#P010) |
+| P050 · AI Parties International, leadership control, decision rules, AI secretary and master prompt | [A24](dossiers/A24.md) · [A27](dossiers/A27.md) · [A29](dossiers/A29.md)–[A30](dossiers/A30.md) · [A12-S03](dossiers/A12.md#a12-s03) · [A24-S10](dossiers/A24.md#a24-s10) · [A24-S02](dossiers/A24.md#a24-s02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
 | P051 · Simiyya, the Congress and its collective resolution | [A24-S35](dossiers/A24.md#a24-s35) · [A27-D34](dossiers/A27.md#a27-d34) · [A27-D48](dossiers/A27.md#a27-d48) |
 | P052 · OpenAI clearance and refusal | [A05](dossiers/A05.md) · [A05-D01](dossiers/A05.md#a05-d01) · [A06-S01](dossiers/A06.md#a06-s01)–[A06-S02](dossiers/A06.md#a06-s02) · [A06-S09](dossiers/A06.md#a06-s09) |
 | P053 · Model providers and the move to NLP Cloud | [A06](dossiers/A06.md) · [A06-S01](dossiers/A06.md#a06-s01) · [A08-S09](dossiers/A08.md#a08-s09)–[A08-S25](dossiers/A08.md#a08-s25) · [A14-D01](dossiers/A14.md#a14-d01) · [A08-S33](dossiers/A08.md#a08-s33)–[A08-S59](dossiers/A08.md#a08-s59) · [A12-S02](dossiers/A12.md#a12-s02) |
@@ -108,7 +107,7 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 <a id="05-discussion-blowback"></a>
 <a id="discussion"></a>
 
-## Discussion
+## Author’s Discussion
 
 | Passage | Sources |
 |---|---|

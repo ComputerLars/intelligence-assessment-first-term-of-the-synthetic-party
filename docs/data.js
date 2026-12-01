@@ -274,7 +274,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P013",
+          "paragraph": "P015",
           "topic": "Party innovation and intra-party democracy",
           "items": [
             "A07-D01",
@@ -286,24 +286,24 @@ window.REGISTER_DATA = {
     },
     {
       "anchor": "methodological-statement",
-      "heading": "Methodological Statement",
+      "heading": "Research Design: Institutional Fictions and Archive Assembly",
       "passages": [
         {
-          "paragraph": "P015",
+          "paragraph": "P017",
           "topic": "Production archive and its scope",
           "items": [
             "Complete dossier register"
           ]
         },
         {
-          "paragraph": "P017",
+          "paragraph": "P019",
           "topic": "Retrospective lecture and recorded conversation",
           "items": [
             "INT-2026-10-15-MALMO"
           ]
         },
         {
-          "paragraph": "P019",
+          "paragraph": "P021",
           "topic": "Source edition, concordance and supplementary material",
           "items": [
             "Complete dossier register",
@@ -319,7 +319,7 @@ window.REGISTER_DATA = {
       "heading": "00. Commissioner: Tasking",
       "passages": [
         {
-          "paragraph": "P028",
+          "paragraph": "P030",
           "topic": "Tasking and source collection",
           "items": [
             "Complete dossier register"
@@ -332,7 +332,7 @@ window.REGISTER_DATA = {
       "heading": "01. Participation Agent: Conscription",
       "passages": [
         {
-          "paragraph": "P030",
+          "paragraph": "P032",
           "topic": "AFP correspondence and four voter declarations",
           "items": [
             "A10-S12",
@@ -342,8 +342,15 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P031",
-          "topic": "Imputed membership and the SABAE training entry",
+          "paragraph": "P033",
+          "topic": "Imputed membership and the absence of a joining process",
+          "items": [
+            "A10-S01"
+          ]
+        },
+        {
+          "paragraph": "P034",
+          "topic": "The SABAE training entry and inherited membership",
           "items": [
             "A07-D01",
             "A10-S01",
@@ -351,7 +358,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P032",
+          "paragraph": "P035",
           "topic": "Fringe-party corpus and representation of non-voters",
           "items": [
             "A07-D01",
@@ -362,14 +369,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P033",
-          "topic": "Alternative Election Night and missing declarations",
-          "items": [
-            "A09-D14"
-          ]
-        },
-        {
-          "paragraph": "P034",
+          "paragraph": "P036",
           "topic": "Discord exchange count and input languages",
           "items": [
             "A15-D02",
@@ -385,14 +385,14 @@ window.REGISTER_DATA = {
       "heading": "02. Information Agent: Attribution",
       "passages": [
         {
-          "paragraph": "P036",
+          "paragraph": "P038",
           "topic": "International press and reception",
           "items": [
             "A22"
           ]
         },
         {
-          "paragraph": "P037",
+          "paragraph": "P039",
           "topic": "Technopopulism and recirculation of press coverage",
           "items": [
             "A11-D02",
@@ -400,7 +400,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P039",
+          "paragraph": "P040",
           "topic": "The two Larses and shared conversation history",
           "items": [
             "A10-S01",
@@ -411,7 +411,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P040",
+          "paragraph": "P041",
           "topic": "The dog-law programme and generated argumentation",
           "items": [
             "A04-D02",
@@ -419,7 +419,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P041",
+          "paragraph": "P042",
           "topic": "DR, Ringberg, basic income and Discord discussion",
           "items": [
             "A09",
@@ -430,7 +430,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P042",
+          "paragraph": "P043",
           "topic": "Attribution and the production of political meaning",
           "items": [
             "A11",
@@ -445,14 +445,14 @@ window.REGISTER_DATA = {
       "heading": "03. Capacity Agent: Power",
       "passages": [
         {
-          "paragraph": "P044",
+          "paragraph": "P045",
           "topic": "AI and the party on the ground",
           "items": [
             "A07-D01"
           ]
         },
         {
-          "paragraph": "P045",
+          "paragraph": "P046",
           "topic": "Commissioning, Life with Artificials and the proposed leader",
           "items": [
             "A03",
@@ -463,7 +463,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P046",
+          "paragraph": "P047",
           "topic": "Consultancy contract, copyright and control",
           "items": [
             "A17-D03",
@@ -473,7 +473,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P047",
+          "paragraph": "P048",
           "topic": "Delegation and the conversational context",
           "items": [
             "A08-D01",
@@ -481,7 +481,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P048",
+          "paragraph": "P049",
           "topic": "Shared history, the Toucan episode and operator intervention",
           "items": [
             "A14-D01",
@@ -492,22 +492,15 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P049",
-          "topic": "AI Parties International and leadership control",
+          "paragraph": "P050",
+          "topic": "AI Parties International, leadership control, decision rules, AI secretary and master prompt",
           "items": [
             "A24",
             "A27",
-            "A29–A30"
-          ]
-        },
-        {
-          "paragraph": "P050",
-          "topic": "Decision rules, AI secretary and master prompt",
-          "items": [
+            "A29–A30",
             "A12-S03",
             "A24-S10",
             "A24-S02",
-            "A29–A30",
             "INT-2026-10-15-MALMO"
           ]
         },
@@ -658,7 +651,7 @@ window.REGISTER_DATA = {
     },
     {
       "anchor": "05-discussion-blowback",
-      "heading": "Discussion",
+      "heading": "Author’s Discussion",
       "passages": [
         {
           "paragraph": "P073",
