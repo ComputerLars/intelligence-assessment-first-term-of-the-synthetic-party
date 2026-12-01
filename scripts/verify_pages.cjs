@@ -42,9 +42,9 @@ for(const anchor of ['03-capacity-control','03-capacity-power','05-assurance-blo
 vm.runInContext('renderArticle()',ctx);assert(!vm.runInContext('content.innerHTML',ctx).includes('.docx'));
 console.log('Verified thematic concordance, stable anchors, supplement routes and no manuscript download.');
 assert(vm.runInContext('data.functions[5].title==="05. Assurance: Blowback"',ctx));
-assert(vm.runInContext('data.concordance.some(c=>c.heading==="Discussion" && c.passages.some(p=>p.paragraph==="P077" && p.items.includes("INT-2026-10-15-MALMO#P064")))',ctx));
-assert(index.references.some(r=>r.section==="05. Assurance: Blowback"&&r.paragraph==="P069"&&r.item_id==="A10-S01"));
-assert(index.references.some(r=>r.section==="Discussion"&&r.paragraph==="P078"&&r.item_id==="A09-S01"));
+assert(vm.runInContext('data.concordance.some(c=>c.heading==="Discussion" && c.passages.some(p=>p.paragraph==="P075" && p.items.includes("INT-2026-10-15-MALMO#P064")))',ctx));
+assert(index.references.some(r=>r.section==="05. Assurance: Blowback"&&r.paragraph==="P067"&&r.item_id==="A10-S01"));
+assert(index.references.some(r=>r.section==="Discussion"&&r.paragraph==="P076"&&r.item_id==="A09-S01"));
 assert(!index.references.some(r=>r.section==="05. Discussion: Blowback"));
 assert(concordance.includes('id="discussion"'));
 console.log('Verified separate Assurance and Discussion sections and remapped manuscript locators.');
