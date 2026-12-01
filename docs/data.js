@@ -641,7 +641,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P072",
+          "paragraph": "P071",
           "topic": "Public contestation procedure",
           "items": [
             "Complete dossier register"
@@ -654,7 +654,7 @@ window.REGISTER_DATA = {
       "heading": "Author’s Discussion",
       "passages": [
         {
-          "paragraph": "P074",
+          "paragraph": "P073",
           "topic": "Competing democratic criteria and their effects",
           "items": [
             "A07",
@@ -666,7 +666,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P075",
+          "paragraph": "P074",
           "topic": "Comparative models of preference-based representation",
           "items": [
             "A07-D01"
@@ -679,14 +679,14 @@ window.REGISTER_DATA = {
       "heading": "Conclusion",
       "passages": [
         {
-          "paragraph": "P078",
+          "paragraph": "P077",
           "topic": "Synthesis of the empirical findings",
           "items": [
             "Complete dossier register"
           ]
         },
         {
-          "paragraph": "P079",
+          "paragraph": "P078",
           "topic": "Limitations and future research",
           "items": [
             "Complete dossier register",

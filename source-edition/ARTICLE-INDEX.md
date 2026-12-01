@@ -102,7 +102,7 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 | P068 · Assurance: affiliation without joining | [A10-S01](dossiers/A10.md#a10-s01) |
 | P069 · Assurance: technical deployments and character identity | [A08](dossiers/A08.md) · [A28](dossiers/A28.md) |
 | P070 · Assurance: internal democracy and control | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
-| P072 · Public contestation procedure | [Complete dossier register](DOSSIERS.md) |
+| P071 · Public contestation procedure | [Complete dossier register](DOSSIERS.md) |
 
 <a id="05-discussion-blowback"></a>
 <a id="discussion"></a>
@@ -111,8 +111,8 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P074 · Competing democratic criteria and their effects | [A07](dossiers/A07.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) · [A28](dossiers/A28.md) · [A30](dossiers/A30.md) · [A08](dossiers/A08.md) |
-| P075 · Comparative models of preference-based representation | [A07-D01](dossiers/A07.md#a07-d01) |
+| P073 · Competing democratic criteria and their effects | [A07](dossiers/A07.md) · [A09](dossiers/A09.md) · [A15](dossiers/A15.md) · [A28](dossiers/A28.md) · [A30](dossiers/A30.md) · [A08](dossiers/A08.md) |
+| P074 · Comparative models of preference-based representation | [A07-D01](dossiers/A07.md#a07-d01) |
 
 <a id="06-conclusion"></a>
 
@@ -120,5 +120,5 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P078 · Synthesis of the empirical findings | [Complete dossier register](DOSSIERS.md) |
-| P079 · Limitations and future research | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P077 · Synthesis of the empirical findings | [Complete dossier register](DOSSIERS.md) |
+| P078 · Limitations and future research | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |

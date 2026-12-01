@@ -56,3 +56,10 @@ assert(index.references.some(r=>r.paragraph==="P035"&&r.item_id==="A10-S01"));
 assert(!index.references.some(r=>r.paragraph==="P034"&&r.item_id==="A09-D14"));
 assert(vm.runInContext('data.concordance.some(c=>c.heading==="03. Capacity Agent: Power" && c.passages.some(p=>p.paragraph==="P054" && p.items.includes("A24-S10") && p.items.includes("A27")))',ctx));
 console.log('Verified the final chapter headings, split membership passages and consolidated International passage.');
+
+// Final proofreading: deletion of the unlinked penultimate Assurance paragraph.
+assert(vm.runInContext("data.concordance.some(c=>c.heading===\"05. Assurance: Blowback\" && c.passages.some(p=>p.paragraph===\"P071\" && p.topic===\"Public contestation procedure\"))",ctx));
+assert(index.references.some(r=>r.section==="Author’s Discussion"&&r.paragraph==="P074"&&r.item_id==="A07-D01"));
+assert(!index.references.some(r=>r.section==="Author’s Discussion"&&r.paragraph==="P075"));
+assert(vm.runInContext("data.concordance.some(c=>c.heading===\"Conclusion\" && c.passages.some(p=>p.paragraph===\"P077\" && p.topic===\"Synthesis of the empirical findings\") && c.passages.some(p=>p.paragraph===\"P078\" && p.topic===\"Limitations and future research\"))",ctx));
+console.log('Verified final Assurance deletion and downstream passage locators.');

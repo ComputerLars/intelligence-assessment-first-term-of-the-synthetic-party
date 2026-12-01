@@ -13,3 +13,7 @@ The assessment concordance and registry navigation follow the revised chapter in
 ### Concordance update · 1 December 2026
 
 The passage locators follow the revised chapter's reordered case, research design and Capacity Agent sections. Removed Discussion passages no longer appear in the concordance (125 record-level source links to 89 distinct records). All 3,056 source records, 32 dossiers, stable identifiers and historical source-file inventory remain unchanged. The source edition remains v.01. The manuscript is not distributed with the source edition.
+
+### Final proofreading update · 1 December 2026
+
+The passage locators now follow the chapter after the deletion of the penultimate Assurance paragraph, which carried no record-level source links. The concordance retains 125 record-level source links to 89 distinct records. The 3,056 source records, 32 dossiers, stable identifiers and historical source-file inventory remain unchanged. The source edition remains v.01. The manuscript is not distributed with the source edition.
