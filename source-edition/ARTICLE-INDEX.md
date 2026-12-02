@@ -2,7 +2,7 @@
 
 **Intelligence Assessment: First Term of The Synthetic Party · v.01**
 
-The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 125 source links to 89 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
+The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 130 source links to 91 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
 
 `P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells, footnotes and typographical section breaks (* * *). Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
 
@@ -14,10 +14,10 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P009 · Founding, residency, training material and organisation | [A01](dossiers/A01.md)–[A05](dossiers/A05.md) · [A05-D01](dossiers/A05.md#a05-d01) · [A07-D01](dossiers/A07.md#a07-d01) · [A17-D03](dossiers/A17.md#a17-d03) · [A18-D02](dossiers/A18.md#a18-d02) |
-| P010 · Electoral registration, Summit and name renewal | [A05-D01](dossiers/A05.md#a05-d01) · [A15-D04](dossiers/A15.md#a15-d04) · [A27](dossiers/A27.md) · [A27-D31](dossiers/A27.md#a27-d31) · [A27-D32](dossiers/A27.md#a27-d32) |
-| P011 · Computer Lars, Leader Lars and legal representation | [A05-D01](dossiers/A05.md#a05-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) |
-| P015 · Party innovation and intra-party democracy | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
+| P008 · Founding, residency, training material and organisation | [A01](dossiers/A01.md)–[A05](dossiers/A05.md) · [A05-D01](dossiers/A05.md#a05-d01) · [A07-D01](dossiers/A07.md#a07-d01) · [A17-D03](dossiers/A17.md#a17-d03) · [A18-D02](dossiers/A18.md#a18-d02) |
+| P009 · Electoral registration, three Synthetic Summits and name renewal | [A05-D01](dossiers/A05.md#a05-d01) · [A15-D04](dossiers/A15.md#a15-d04) · [A27](dossiers/A27.md) · [A27-D31](dossiers/A27.md#a27-d31) · [A27-D32](dossiers/A27.md#a27-d32) · [A28](dossiers/A28.md) · [A28-S83](dossiers/A28.md#a28-s83) · [A28-D40](dossiers/A28.md#a28-d40) · [A28-D32](dossiers/A28.md#a28-d32) · [A28-S145](dossiers/A28.md#a28-s145) |
+| P010 · Computer Lars, Leader Lars and legal representation | [A05-D01](dossiers/A05.md#a05-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) |
+| P013 · Party innovation and intra-party democracy | [A07-D01](dossiers/A07.md#a07-d01) · [A09-D14](dossiers/A09.md#a09-d14) · [A15-D02](dossiers/A15.md#a15-d02) |
 
 <a id="methodological-statement"></a>
 
@@ -25,9 +25,9 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P017 · Production archive and its scope | [Complete dossier register](DOSSIERS.md) |
-| P017 · Retrospective lecture and recorded conversation | [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P018 · Source edition, concordance and supplementary material | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
+| P015 · Production archive and its scope | [Complete dossier register](DOSSIERS.md) |
+| P015 · Retrospective lecture and recorded conversation | [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P016 · Source edition, concordance and supplementary material | [Complete dossier register](DOSSIERS.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
 
 <a id="00-tasking-and-scope"></a>
 
@@ -35,7 +35,7 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P031 · Tasking and source collection | [Complete dossier register](DOSSIERS.md) |
+| P030 · Tasking and source collection | [Complete dossier register](DOSSIERS.md) |
 
 <a id="01-participation-conscription"></a>
 
@@ -43,10 +43,11 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 
 | Passage | Sources |
 |---|---|
-| P033 · AFP correspondence and four voter declarations | [A10-S12](dossiers/A10.md#a10-s12) · [A10-S02](dossiers/A10.md#a10-s02) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
-| P034 · Imputed membership and the absence of a joining process | [A10-S01](dossiers/A10.md#a10-s01) |
-| P035 · The SABAE training entry and inherited membership | [A07-D01](dossiers/A07.md#a07-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A07](dossiers/A07.md) |
-| P036 · Fringe-party corpus and representation of non-voters | [A07-D01](dossiers/A07.md#a07-d01) · [A14-D01](dossiers/A14.md#a14-d01) · [A07](dossiers/A07.md) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P032 · AFP correspondence and four voter declarations | [A10-S12](dossiers/A10.md#a10-s12) · [A10-S02](dossiers/A10.md#a10-s02) · [A10](dossiers/A10.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P033 · Imputed membership and the absence of a joining process | [A10-S01](dossiers/A10.md#a10-s01) |
+| P034 · The SABAE training entry and inherited membership | [A07-D01](dossiers/A07.md#a07-d01) · [A10-S01](dossiers/A10.md#a10-s01) · [A07](dossiers/A07.md) |
+| P035 · Fringe-party corpus and scripted representation of non-voters | [A07-D01](dossiers/A07.md#a07-d01) · [A14-D01](dossiers/A14.md#a14-d01) · [A07](dossiers/A07.md) · [A10](dossiers/A10.md) |
+| P036 · Negative symmetry and the unrecorded non-voter constituency | [A07-D01](dossiers/A07.md#a07-d01) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
 | P037 · Discord exchange count and input languages | [A15-D02](dossiers/A15.md#a15-d02) · [A14-D01](dossiers/A14.md#a14-d01) · [Exchange and cost audit](supplements/methods/README.md) · [Input languages](supplements/methods/language/README.md) |
 
 <a id="02-information-attribution"></a>

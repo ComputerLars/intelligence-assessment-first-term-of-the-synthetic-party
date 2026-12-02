@@ -1,26 +1,31 @@
 paragraph	section	item_id	representation	passage
-P009	Case and Conceptual Framework	A05-D01	full-treated	Founding, residency, training material and organisation
-P009	Case and Conceptual Framework	A07-D01	full-treated	Founding, residency, training material and organisation
-P009	Case and Conceptual Framework	A17-D03	full-treated	Founding, residency, training material and organisation
-P009	Case and Conceptual Framework	A18-D02	extract	Founding, residency, training material and organisation
-P010	Case and Conceptual Framework	A05-D01	full-treated	Electoral registration, Summit and name renewal
-P010	Case and Conceptual Framework	A15-D04	full-text	Electoral registration, Summit and name renewal
-P010	Case and Conceptual Framework	A27-D31	full-treated	Electoral registration, Summit and name renewal
-P010	Case and Conceptual Framework	A27-D32	full-treated	Electoral registration, Summit and name renewal
-P011	Case and Conceptual Framework	A05-D01	full-treated	Computer Lars, Leader Lars and legal representation
-P011	Case and Conceptual Framework	A10-S01	extract	Computer Lars, Leader Lars and legal representation
-P011	Case and Conceptual Framework	A14-D01	full-text	Computer Lars, Leader Lars and legal representation
-P011	Case and Conceptual Framework	A15-D05	full-treated	Computer Lars, Leader Lars and legal representation
-P015	Case and Conceptual Framework	A07-D01	full-treated	Party innovation and intra-party democracy
-P015	Case and Conceptual Framework	A09-D14	full-text	Party innovation and intra-party democracy
-P015	Case and Conceptual Framework	A15-D02	full-treated	Party innovation and intra-party democracy
-P033	01. Participation Agent: Conscription	A10-S12	extract	AFP correspondence and four voter declarations
-P033	01. Participation Agent: Conscription	A10-S02	extract	AFP correspondence and four voter declarations
-P034	01. Participation Agent: Conscription	A10-S01	extract	Imputed membership and the absence of a joining process
-P035	01. Participation Agent: Conscription	A07-D01	full-treated	The SABAE training entry and inherited membership
-P035	01. Participation Agent: Conscription	A10-S01	extract	The SABAE training entry and inherited membership
-P036	01. Participation Agent: Conscription	A07-D01	full-treated	Fringe-party corpus and representation of non-voters
-P036	01. Participation Agent: Conscription	A14-D01	full-text	Fringe-party corpus and representation of non-voters
+P008	Case and Conceptual Framework	A05-D01	full-treated	Founding, residency, training material and organisation
+P008	Case and Conceptual Framework	A07-D01	full-treated	Founding, residency, training material and organisation
+P008	Case and Conceptual Framework	A17-D03	full-treated	Founding, residency, training material and organisation
+P008	Case and Conceptual Framework	A18-D02	extract	Founding, residency, training material and organisation
+P009	Case and Conceptual Framework	A05-D01	full-treated	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A15-D04	full-text	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A27-D31	full-treated	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A27-D32	full-treated	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A28-S83	extract	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A28-D40	full-treated	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A28-D32	full-treated	Electoral registration, three Synthetic Summits and name renewal
+P009	Case and Conceptual Framework	A28-S145	extract	Electoral registration, three Synthetic Summits and name renewal
+P010	Case and Conceptual Framework	A05-D01	full-treated	Computer Lars, Leader Lars and legal representation
+P010	Case and Conceptual Framework	A10-S01	extract	Computer Lars, Leader Lars and legal representation
+P010	Case and Conceptual Framework	A14-D01	full-text	Computer Lars, Leader Lars and legal representation
+P010	Case and Conceptual Framework	A15-D05	full-treated	Computer Lars, Leader Lars and legal representation
+P013	Case and Conceptual Framework	A07-D01	full-treated	Party innovation and intra-party democracy
+P013	Case and Conceptual Framework	A09-D14	full-text	Party innovation and intra-party democracy
+P013	Case and Conceptual Framework	A15-D02	full-treated	Party innovation and intra-party democracy
+P032	01. Participation Agent: Conscription	A10-S12	extract	AFP correspondence and four voter declarations
+P032	01. Participation Agent: Conscription	A10-S02	extract	AFP correspondence and four voter declarations
+P033	01. Participation Agent: Conscription	A10-S01	extract	Imputed membership and the absence of a joining process
+P034	01. Participation Agent: Conscription	A07-D01	full-treated	The SABAE training entry and inherited membership
+P034	01. Participation Agent: Conscription	A10-S01	extract	The SABAE training entry and inherited membership
+P035	01. Participation Agent: Conscription	A07-D01	full-treated	Fringe-party corpus and scripted representation of non-voters
+P035	01. Participation Agent: Conscription	A14-D01	full-text	Fringe-party corpus and scripted representation of non-voters
+P036	01. Participation Agent: Conscription	A07-D01	full-treated	Negative symmetry and the unrecorded non-voter constituency
 P037	01. Participation Agent: Conscription	A15-D02	full-treated	Discord exchange count and input languages
 P037	01. Participation Agent: Conscription	A14-D01	full-text	Discord exchange count and input languages
 P040	02. Information Agent: Attribution	A11-D02	full-treated	Technopopulism and recirculation of press coverage

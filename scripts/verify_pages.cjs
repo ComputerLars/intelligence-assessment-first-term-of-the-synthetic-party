@@ -49,11 +49,11 @@ assert(!index.references.some(r=>r.section==="05. Discussion: Blowback"));
 assert(concordance.includes('id="discussion"'));
 console.log('Verified separate Assurance and Discussion sections and remapped manuscript locators.');
 
-assert(vm.runInContext('data.concordance.some(c=>c.heading==="Research Design: Institutional Fictions and Archive Assembly" && c.passages.some(p=>p.paragraph==="P018"))',ctx));
+assert(vm.runInContext('data.concordance.some(c=>c.heading==="Research Design: Institutional Fictions and Archive Assembly" && c.passages.some(p=>p.paragraph==="P016"))',ctx));
+assert(index.references.some(r=>r.paragraph==="P033"&&r.item_id==="A10-S01"));
+assert(index.references.some(r=>r.paragraph==="P034"&&r.item_id==="A07-D01"));
 assert(index.references.some(r=>r.paragraph==="P034"&&r.item_id==="A10-S01"));
-assert(index.references.some(r=>r.paragraph==="P035"&&r.item_id==="A07-D01"));
-assert(index.references.some(r=>r.paragraph==="P035"&&r.item_id==="A10-S01"));
-assert(!index.references.some(r=>r.paragraph==="P034"&&r.item_id==="A09-D14"));
+assert(!index.references.some(r=>r.paragraph==="P033"&&r.item_id==="A09-D14"));
 assert(vm.runInContext('data.concordance.some(c=>c.heading==="03. Capacity Agent: Power" && c.passages.some(p=>p.paragraph==="P054" && p.items.includes("A24-S10") && p.items.includes("A27")))',ctx));
 console.log('Verified the final chapter headings, split membership passages and consolidated International passage.');
 
@@ -63,3 +63,11 @@ assert(index.references.some(r=>r.section==="Author’s Discussion"&&r.paragraph
 assert(!index.references.some(r=>r.section==="Author’s Discussion"&&r.paragraph==="P075"));
 assert(vm.runInContext("data.concordance.some(c=>c.heading===\"Conclusion\" && c.passages.some(p=>p.paragraph===\"P077\" && p.topic===\"Synthesis of the empirical findings\") && c.passages.some(p=>p.paragraph===\"P078\" && p.topic===\"Limitations and future research\"))",ctx));
 console.log('Verified final Assurance deletion and downstream passage locators.');
+
+// Final authorial revision: early locator remap, split non-voter passage and summit sequence.
+assert(index.references.some(r=>r.paragraph==="P035"&&r.item_id==="A14-D01"));
+assert(index.references.some(r=>r.paragraph==="P036"&&r.item_id==="A07-D01"));
+assert(vm.runInContext("data.concordance.some(c=>c.heading===\"01. Participation Agent: Conscription\" && c.passages.some(p=>p.paragraph===\"P036\" && p.items.includes(\"INT-2026-10-15-MALMO\")))",ctx));
+for(const id of ["A28-S83","A28-D40","A28-D32","A28-S145"])assert(index.references.some(r=>r.paragraph==="P009"&&r.item_id===id));
+assert(index.references.some(r=>r.paragraph==="P013"&&r.item_id==="A07-D01"));
+console.log('Verified revised case, summit sequence and split non-voter passages.');

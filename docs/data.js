@@ -242,7 +242,7 @@ window.REGISTER_DATA = {
       "heading": "Case and Conceptual Framework",
       "passages": [
         {
-          "paragraph": "P009",
+          "paragraph": "P008",
           "topic": "Founding, residency, training material and organisation",
           "items": [
             "A01–A05",
@@ -253,18 +253,23 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P010",
-          "topic": "Electoral registration, Summit and name renewal",
+          "paragraph": "P009",
+          "topic": "Electoral registration, three Synthetic Summits and name renewal",
           "items": [
             "A05-D01",
             "A15-D04",
             "A27",
             "A27-D31",
-            "A27-D32"
+            "A27-D32",
+            "A28",
+            "A28-S83",
+            "A28-D40",
+            "A28-D32",
+            "A28-S145"
           ]
         },
         {
-          "paragraph": "P011",
+          "paragraph": "P010",
           "topic": "Computer Lars, Leader Lars and legal representation",
           "items": [
             "A05-D01",
@@ -274,7 +279,7 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P015",
+          "paragraph": "P013",
           "topic": "Party innovation and intra-party democracy",
           "items": [
             "A07-D01",
@@ -289,21 +294,21 @@ window.REGISTER_DATA = {
       "heading": "Research Design: Institutional Fictions and Archive Assembly",
       "passages": [
         {
-          "paragraph": "P017",
+          "paragraph": "P015",
           "topic": "Production archive and its scope",
           "items": [
             "Complete dossier register"
           ]
         },
         {
-          "paragraph": "P017",
+          "paragraph": "P015",
           "topic": "Retrospective lecture and recorded conversation",
           "items": [
             "INT-2026-10-15-MALMO"
           ]
         },
         {
-          "paragraph": "P018",
+          "paragraph": "P016",
           "topic": "Source edition, concordance and supplementary material",
           "items": [
             "Complete dossier register",
@@ -319,7 +324,7 @@ window.REGISTER_DATA = {
       "heading": "00. Commissioner: Tasking",
       "passages": [
         {
-          "paragraph": "P031",
+          "paragraph": "P030",
           "topic": "Tasking and source collection",
           "items": [
             "Complete dossier register"
@@ -332,7 +337,7 @@ window.REGISTER_DATA = {
       "heading": "01. Participation Agent: Conscription",
       "passages": [
         {
-          "paragraph": "P033",
+          "paragraph": "P032",
           "topic": "AFP correspondence and four voter declarations",
           "items": [
             "A10-S12",
@@ -342,14 +347,14 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P034",
+          "paragraph": "P033",
           "topic": "Imputed membership and the absence of a joining process",
           "items": [
             "A10-S01"
           ]
         },
         {
-          "paragraph": "P035",
+          "paragraph": "P034",
           "topic": "The SABAE training entry and inherited membership",
           "items": [
             "A07-D01",
@@ -358,13 +363,20 @@ window.REGISTER_DATA = {
           ]
         },
         {
-          "paragraph": "P036",
-          "topic": "Fringe-party corpus and representation of non-voters",
+          "paragraph": "P035",
+          "topic": "Fringe-party corpus and scripted representation of non-voters",
           "items": [
             "A07-D01",
             "A14-D01",
             "A07",
-            "A10",
+            "A10"
+          ]
+        },
+        {
+          "paragraph": "P036",
+          "topic": "Negative symmetry and the unrecorded non-voter constituency",
+          "items": [
+            "A07-D01",
             "INT-2026-10-15-MALMO"
           ]
         },
