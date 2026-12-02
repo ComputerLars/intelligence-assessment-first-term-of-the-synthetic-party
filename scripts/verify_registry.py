@@ -5,7 +5,7 @@ def rows(p):return list(csv.DictReader(p.open(),delimiter='\t'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 cat=rows(ROOT/'source-edition/CATALOGUE.tsv');refs=rows(ROOT/'source-edition/ARTICLE-REFERENCES.tsv');files=rows(ROOT/'source-edition/SOURCE_FILES.tsv')
 assert len(cat)==3056 and len({r['item_id'] for r in cat})==3056
-assert len(refs)==130 and len({r['item_id'] for r in refs})==91
+assert len(refs)==128 and len({r['item_id'] for r in refs})==89
 assert len({(r['paragraph'],r['item_id']) for r in refs})==len(refs)
 assert all(re.fullmatch(r'P\d{3}',r['paragraph']) and r['passage'] for r in refs)
 cat_by_id={r['item_id']:r for r in cat}

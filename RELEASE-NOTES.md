@@ -21,3 +21,7 @@ The passage locators now follow the chapter after the deletion of the penultimat
 ### Concordance update · 2 December 2026
 
 The passage locators follow the author's final revision of the chapter. The case entry now links the Aarhus, Warsaw and Linz summit sequence, and the two non-voter passages have separate source routes. The concordance contains 130 record-level source links to 91 distinct records. All 3,056 source records, 32 dossiers, stable identifiers and historical source-file inventory remain unchanged. The source edition remains v.01. The manuscript is not distributed with the source edition.
+
+### Concordance refinement · 2 December 2026
+
+The paragraph locators remain unchanged following further compression of the chapter. Two links concerning the deleted integration-charge detail have been removed from the assessment concordance; the underlying records remain in the source edition. The concordance contains 128 record-level links to 89 distinct records. All 3,056 source records, 32 dossiers, stable identifiers and historical source-file inventory remain unchanged. The source edition remains v.01. The manuscript is not distributed with the source edition.

@@ -2,7 +2,7 @@
 
 **Intelligence Assessment: First Term of The Synthetic Party · v.01**
 
-The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 130 source links to 91 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
+The concordance follows the revised chapter in preparation. The manuscript is not distributed with the source edition. The [record-level table](ARTICLE-REFERENCES.tsv) contains 128 source links to 89 distinct records. The thematic routes below also include dossier-level references and supplements. External publications and legal sources are cited in the chapter itself.
 
 `P` identifies the top-level Word paragraph in the revised manuscript, counting from the title, including headings and blank paragraphs but excluding table cells, footnotes and typographical section breaks (* * *). Passage descriptions allow readers to locate the relevant material without relying on paragraph numbers. Record and dossier identifiers remain unchanged.
 
@@ -77,7 +77,7 @@ The concordance follows the revised chapter in preparation. The manuscript is no
 | P050 · Shared history, the Toucan episode and operator intervention | [A14-D01](dossiers/A14.md#a14-d01) · [A15-D05](dossiers/A15.md#a15-d05) · [A08-D01](dossiers/A08.md#a08-d01) · [A15-D02](dossiers/A15.md#a15-d02) · [Recorded conversation · P010](supplements/malmo/TRANSCRIPT.md#P010) |
 | P051 · OpenAI clearance and refusal | [A05](dossiers/A05.md) · [A05-D01](dossiers/A05.md#a05-d01) · [A06-S01](dossiers/A06.md#a06-s01)–[A06-S02](dossiers/A06.md#a06-s02) · [A06-S09](dossiers/A06.md#a06-s09) |
 | P052 · Model providers and the move to NLP Cloud | [A06](dossiers/A06.md) · [A06-S01](dossiers/A06.md#a06-s01) · [A08-S09](dossiers/A08.md#a08-s09)–[A08-S25](dossiers/A08.md#a08-s25) · [A14-D01](dossiers/A14.md#a14-d01) · [A08-S33](dossiers/A08.md#a08-s33)–[A08-S59](dossiers/A08.md#a08-s59) · [A12-S02](dossiers/A12.md#a12-s02) |
-| P053 · Cloud costs, private credit and reimbursement | [A14-S07](dossiers/A14.md#a14-s07) · [A14-S13](dossiers/A14.md#a14-s13) · [A17-D03](dossiers/A17.md#a17-d03) · [A08](dossiers/A08.md) · [A08-D12](dossiers/A08.md#a08-d12) · [A08-D08](dossiers/A08.md#a08-d08) · [A08-D05](dossiers/A08.md#a08-d05) · [A08-D31](dossiers/A08.md#a08-d31) · [Exchange and cost audit](supplements/methods/README.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
+| P053 · Cloud costs, private credit and reimbursement | [A17-D03](dossiers/A17.md#a17-d03) · [A08](dossiers/A08.md) · [A08-D12](dossiers/A08.md#a08-d12) · [A08-D08](dossiers/A08.md#a08-d08) · [A08-D05](dossiers/A08.md#a08-d05) · [A08-D31](dossiers/A08.md#a08-d31) · [Exchange and cost audit](supplements/methods/README.md) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
 | P054 · AI Parties International, leadership control, decision rules, AI secretary and master prompt | [A24](dossiers/A24.md) · [A27](dossiers/A27.md) · [A29](dossiers/A29.md)–[A30](dossiers/A30.md) · [A12-S03](dossiers/A12.md#a12-s03) · [A24-S10](dossiers/A24.md#a24-s10) · [A24-S02](dossiers/A24.md#a24-s02) · [Retrospective lecture and conversation](supplements/malmo/README.md) |
 | P055 · Simiyya, the Congress and its collective resolution | [A24-S35](dossiers/A24.md#a24-s35) · [A27-D34](dossiers/A27.md#a27-d34) · [A27-D48](dossiers/A27.md#a27-d48) |
 

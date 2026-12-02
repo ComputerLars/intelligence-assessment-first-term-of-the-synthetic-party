@@ -529,8 +529,6 @@ window.REGISTER_DATA = {
           "paragraph": "P053",
           "topic": "Cloud costs, private credit and reimbursement",
           "items": [
-            "A14-S07",
-            "A14-S13",
             "A17-D03",
             "A08",
             "A08-D12",
